@@ -1,0 +1,129 @@
+{
+  "benchmark": "B2-cost-to-trade",
+  "asset": "SOL",
+  "script_version": "0.2",
+  "timestamp_utc": "2026-12-08T06:08:38.196311+00:00",
+  "region": "us-east",
+  "method": "public order-book snapshot; total_cost_bps = published taker fee + measured half-spread + measured slippage to market-buy SOL for the notional",
+  "sizes_usd": [
+    10000,
+    100000
+  ],
+  "results": [
+    {
+      "venue": "coinbase",
+      "label": "Coinbase",
+      "host": "api.exchange.coinbase.com",
+      "error_detail": null,
+      "best_bid": 59.84,
+      "best_ask": 59.85,
+      "mid": 59.84,
+      "half_spread_bps": 0.835,
+      "taker_fee_bps": 60,
+      "fee_as_of": "2026-07-10",
+      "fee_source": "https://help.coinbase.com/en/coinbase/trading-and-funding/advanced-trade/advanced-trade-fees",
+      "sizes": {
+        "10000": {
+          "slippage_bps": 0.29,
+          "total_cost_bps": 61.12
+        },
+        "100000": {
+          "slippage_bps": 3.28,
+          "total_cost_bps": 64.11
+        }
+      }
+    },
+    {
+      "venue": "kraken",
+      "label": "Kraken",
+      "host": "api.kraken.com",
+      "error_detail": null,
+      "best_bid": 59.84,
+      "best_ask": 59.85,
+      "mid": 59.84,
+      "half_spread_bps": 0.835,
+      "taker_fee_bps": 80,
+      "fee_as_of": "2026-07-10",
+      "fee_source": "https://www.kraken.com/features/fee-schedule",
+      "sizes": {
+        "10000": {
+          "slippage_bps": 0,
+          "total_cost_bps": 80.83
+        },
+        "100000": {
+          "slippage_bps": 3.43,
+          "total_cost_bps": 84.27
+        }
+      }
+    },
+    {
+      "venue": "gemini",
+      "label": "Gemini",
+      "host": "api.gemini.com",
+      "error_detail": null,
+      "best_bid": 59.833,
+      "best_ask": 59.859,
+      "mid": 59.85,
+      "half_spread_bps": 2.172,
+      "taker_fee_bps": 120,
+      "fee_as_of": "2026-07-10",
+      "fee_source": "https://www.gemini.com/fees/activetrader-fee-schedule",
+      "sizes": {
+        "10000": {
+          "slippage_bps": 0,
+          "total_cost_bps": 122.17
+        },
+        "100000": {
+          "slippage_bps": 13.25,
+          "total_cost_bps": 135.42
+        }
+      }
+    },
+    {
+      "venue": "bitstamp",
+      "label": "Bitstamp",
+      "host": "www.bitstamp.net",
+      "error_detail": null,
+      "best_bid": 59.847,
+      "best_ask": 59.848,
+      "mid": 59.85,
+      "half_spread_bps": 0.084,
+      "taker_fee_bps": 40,
+      "fee_as_of": "2026-07-10",
+      "fee_source": "https://www.bitstamp.net/fee-schedule/",
+      "sizes": {
+        "10000": {
+          "slippage_bps": 0,
+          "total_cost_bps": 40.08
+        },
+        "100000": {
+          "slippage_bps": 2.27,
+          "total_cost_bps": 42.35
+        }
+      }
+    },
+    {
+      "venue": "binanceus",
+      "label": "Binance.US",
+      "host": "api.binance.us",
+      "error_detail": null,
+      "best_bid": 59.85,
+      "best_ask": 59.86,
+      "mid": 59.86,
+      "half_spread_bps": 0.835,
+      "taker_fee_bps": 2,
+      "fee_as_of": "2026-07-10",
+      "fee_source": "https://www.binance.us/fees",
+      "sizes": {
+        "10000": {
+          "slippage_bps": 3.55,
+          "total_cost_bps": 6.38
+        },
+        "100000": {
+          "slippage_bps": 11.67,
+          "total_cost_bps": 14.5
+        }
+      }
+    }
+  ]
+}
