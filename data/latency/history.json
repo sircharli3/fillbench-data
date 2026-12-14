@@ -2,7 +2,7 @@
   "benchmark": "B1-exchange-rest-latency",
   "description": "Daily REST API latency (p50 + p95, ms) per crypto exchange over time, measured from a fixed US East server. One record per UTC day.",
   "unit": "milliseconds",
-  "generated_utc": "2026-12-13T06:08:33.659620+00:00",
+  "generated_utc": "2026-12-14T06:08:36.424583+00:00",
   "history": [
     {
       "date": "2026-07-06",
@@ -9675,60 +9675,121 @@
     },
     {
       "date": "2026-12-13",
-      "timestamp_utc": "2026-12-13T06:07:03.321797+00:00",
+      "timestamp_utc": "2026-12-13T22:07:03.235157+00:00",
       "region": "us-east",
       "venues": {
         "coinbase": {
-          "p50": 8.89,
-          "p95": 15.64,
+          "p50": 8.94,
+          "p95": 11.38,
+          "label": "Coinbase",
+          "us": "yes"
+        },
+        "kraken": {
+          "p50": 10.18,
+          "p95": 20.7,
+          "label": "Kraken",
+          "us": "yes"
+        },
+        "gemini": {
+          "p50": 19.16,
+          "p95": 24.68,
+          "label": "Gemini",
+          "us": "yes"
+        },
+        "bitstamp": {
+          "p50": 5.52,
+          "p95": 26.16,
+          "label": "Bitstamp",
+          "us": "yes"
+        },
+        "binanceus": {
+          "p50": 147.47,
+          "p95": 148.6,
+          "label": "Binance.US",
+          "us": "yes"
+        },
+        "okx": {
+          "p50": 178.29,
+          "p95": 196.24,
+          "label": "OKX",
+          "us": "yes"
+        },
+        "cryptocom": {
+          "p50": 185.89,
+          "p95": 194.78,
+          "label": "Crypto.com",
+          "us": "yes"
+        },
+        "bitfinex": {
+          "p50": 9.77,
+          "p95": 12.0,
+          "label": "Bitfinex",
+          "us": "no"
+        },
+        "kucoin": {
+          "p50": 165.04,
+          "p95": 185.31,
+          "label": "KuCoin",
+          "us": "no"
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "timestamp_utc": "2026-12-14T06:07:04.077110+00:00",
+      "region": "us-east",
+      "venues": {
+        "coinbase": {
+          "p50": 10.06,
+          "p95": 15.72,
           "label": "Coinbase",
           "us": "yes"
         },
         "kraken": {
           "p50": 9.91,
-          "p95": 16.33,
+          "p95": 19.63,
           "label": "Kraken",
           "us": "yes"
         },
         "gemini": {
-          "p50": 17.74,
-          "p95": 21.26,
+          "p50": 19.67,
+          "p95": 23.56,
           "label": "Gemini",
           "us": "yes"
         },
         "bitstamp": {
-          "p50": 5.42,
-          "p95": 39.33,
+          "p50": 5.11,
+          "p95": 100.7,
           "label": "Bitstamp",
           "us": "yes"
         },
         "binanceus": {
-          "p50": 151.25,
-          "p95": 152.58,
+          "p50": 148.7,
+          "p95": 153.27,
           "label": "Binance.US",
           "us": "yes"
         },
         "okx": {
-          "p50": 175.52,
-          "p95": 187.0,
+          "p50": 177.99,
+          "p95": 251.92,
           "label": "OKX",
           "us": "yes"
         },
         "cryptocom": {
-          "p50": 184.17,
-          "p95": 199.35,
+          "p50": 179.71,
+          "p95": 185.23,
           "label": "Crypto.com",
           "us": "yes"
         },
         "bitfinex": {
-          "p50": 8.14,
-          "p95": 10.1,
+          "p50": 12.34,
+          "p95": 15.5,
           "label": "Bitfinex",
           "us": "no"
         },
         "kucoin": {
-          "p50": 176.61,
-          "p95": 190.35,
+          "p50": 175.55,
+          "p95": 194.61,
           "label": "KuCoin",
           "us": "no"
         }
