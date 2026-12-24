@@ -4,7 +4,7 @@
   "description": "Daily total one-way taker cost (bps) to market-buy $10,000 of SOL per US crypto exchange: published taker fee + measured half-spread + measured slippage. One record per UTC day.",
   "unit": "basis_points",
   "primary_size_usd": 10000,
-  "generated_utc": "2026-12-23T06:08:38.327092+00:00",
+  "generated_utc": "2026-12-24T06:08:41.853430+00:00",
   "history": [
     {
       "date": "2026-07-10",
@@ -5288,32 +5288,64 @@
     },
     {
       "date": "2026-12-23",
-      "timestamp_utc": "2026-12-23T06:08:36.542425+00:00",
+      "timestamp_utc": "2026-12-23T22:08:36.661062+00:00",
       "region": "us-east",
       "venues": {
         "coinbase": {
-          "total_cost_bps": 62.04,
-          "half_spread_bps": 0.857,
+          "total_cost_bps": 62.15,
+          "half_spread_bps": 0.847,
           "label": "Coinbase"
         },
         "kraken": {
-          "total_cost_bps": 81.71,
-          "half_spread_bps": 1.714,
+          "total_cost_bps": 80.85,
+          "half_spread_bps": 0.846,
           "label": "Kraken"
         },
         "gemini": {
-          "total_cost_bps": 124.45,
-          "half_spread_bps": 3.944,
+          "total_cost_bps": 124.74,
+          "half_spread_bps": 4.74,
           "label": "Gemini"
         },
         "bitstamp": {
-          "total_cost_bps": 40.25,
-          "half_spread_bps": 0.086,
+          "total_cost_bps": 40.52,
+          "half_spread_bps": 0.254,
           "label": "Bitstamp"
         },
         "binanceus": {
-          "total_cost_bps": 5.46,
-          "half_spread_bps": 0.857,
+          "total_cost_bps": 6.24,
+          "half_spread_bps": 1.692,
+          "label": "Binance.US"
+        }
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "timestamp_utc": "2026-12-24T06:08:40.546354+00:00",
+      "region": "us-east",
+      "venues": {
+        "coinbase": {
+          "total_cost_bps": 60.84,
+          "half_spread_bps": 0.841,
+          "label": "Coinbase"
+        },
+        "kraken": {
+          "total_cost_bps": 82.49,
+          "half_spread_bps": 0.841,
+          "label": "Kraken"
+        },
+        "gemini": {
+          "total_cost_bps": 123.69,
+          "half_spread_bps": 2.187,
+          "label": "Gemini"
+        },
+        "bitstamp": {
+          "total_cost_bps": 40.17,
+          "half_spread_bps": 0.084,
+          "label": "Bitstamp"
+        },
+        "binanceus": {
+          "total_cost_bps": 6.06,
+          "half_spread_bps": 1.682,
           "label": "Binance.US"
         }
       }
