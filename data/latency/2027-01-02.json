@@ -1,0 +1,222 @@
+{
+  "benchmark": "B1-exchange-rest-latency",
+  "script_version": "0.2",
+  "timestamp_utc": "2027-01-02T06:07:03.704584+00:00",
+  "region": "us-east",
+  "method": "keep-alive HTTPS GET, TLS handshake excluded (see connect_ms)",
+  "samples_per_venue": 50,
+  "results": [
+    {
+      "venue": "coinbase",
+      "host": "api.exchange.coinbase.com",
+      "path": "/products/BTC-USD/ticker",
+      "samples_requested": 50,
+      "samples_ok": 50,
+      "errors": 0,
+      "connect_ms": 20.725,
+      "connect_ms_min": 18.214,
+      "connect_samples": 5,
+      "error_detail": null,
+      "stats_ms": {
+        "min": 6.91,
+        "p50": 8.98,
+        "p95": 14.9,
+        "p99": 59.63,
+        "max": 86.65,
+        "mean": 11.78
+      },
+      "us": "yes",
+      "label": "Coinbase"
+    },
+    {
+      "venue": "kraken",
+      "host": "api.kraken.com",
+      "path": "/0/public/Ticker?pair=XBTUSD",
+      "samples_requested": 50,
+      "samples_ok": 50,
+      "errors": 0,
+      "connect_ms": 25.989,
+      "connect_ms_min": 11.468,
+      "connect_samples": 5,
+      "error_detail": null,
+      "stats_ms": {
+        "min": 8.58,
+        "p50": 11.71,
+        "p95": 14.87,
+        "p99": 15.33,
+        "max": 15.68,
+        "mean": 11.82
+      },
+      "us": "yes",
+      "label": "Kraken"
+    },
+    {
+      "venue": "gemini",
+      "host": "api.gemini.com",
+      "path": "/v1/pubticker/btcusd",
+      "samples_requested": 50,
+      "samples_ok": 50,
+      "errors": 0,
+      "connect_ms": 27.871,
+      "connect_ms_min": 26.798,
+      "connect_samples": 5,
+      "error_detail": null,
+      "stats_ms": {
+        "min": 16.35,
+        "p50": 18.95,
+        "p95": 26.43,
+        "p99": 32.84,
+        "max": 35.13,
+        "mean": 19.83
+      },
+      "us": "yes",
+      "label": "Gemini"
+    },
+    {
+      "venue": "bitstamp",
+      "host": "www.bitstamp.net",
+      "path": "/api/v2/ticker/btcusd/",
+      "samples_requested": 50,
+      "samples_ok": 50,
+      "errors": 0,
+      "connect_ms": 11.914,
+      "connect_ms_min": 10.449,
+      "connect_samples": 5,
+      "error_detail": null,
+      "stats_ms": {
+        "min": 3.66,
+        "p50": 5.43,
+        "p95": 15.51,
+        "p99": 130.03,
+        "max": 230.79,
+        "mean": 10.97
+      },
+      "us": "yes",
+      "label": "Bitstamp"
+    },
+    {
+      "venue": "binanceus",
+      "host": "api.binance.us",
+      "path": "/api/v3/ticker/price?symbol=BTCUSDT",
+      "samples_requested": 50,
+      "samples_ok": 50,
+      "errors": 0,
+      "connect_ms": 8.744,
+      "connect_ms_min": 7.137,
+      "connect_samples": 5,
+      "error_detail": null,
+      "stats_ms": {
+        "min": 148.32,
+        "p50": 152.06,
+        "p95": 153.41,
+        "p99": 156.82,
+        "max": 159.02,
+        "mean": 150.98
+      },
+      "us": "yes",
+      "label": "Binance.US"
+    },
+    {
+      "venue": "okx",
+      "host": "www.okx.com",
+      "path": "/api/v5/market/ticker?instId=BTC-USDT",
+      "samples_requested": 50,
+      "samples_ok": 50,
+      "errors": 0,
+      "connect_ms": 11.568,
+      "connect_ms_min": 9.9,
+      "connect_samples": 5,
+      "error_detail": null,
+      "stats_ms": {
+        "min": 161.26,
+        "p50": 164.62,
+        "p95": 169.16,
+        "p99": 170.38,
+        "max": 170.72,
+        "mean": 165.13
+      },
+      "us": "yes",
+      "label": "OKX"
+    },
+    {
+      "venue": "cryptocom",
+      "host": "api.crypto.com",
+      "path": "/v2/public/get-ticker?instrument_name=BTC_USDT",
+      "samples_requested": 50,
+      "samples_ok": 50,
+      "errors": 0,
+      "connect_ms": 15.638,
+      "connect_ms_min": 13.763,
+      "connect_samples": 5,
+      "error_detail": null,
+      "stats_ms": {
+        "min": 176.57,
+        "p50": 182.73,
+        "p95": 212.66,
+        "p99": 258.02,
+        "max": 269.63,
+        "mean": 188.11
+      },
+      "us": "yes",
+      "label": "Crypto.com"
+    },
+    {
+      "venue": "bitfinex",
+      "host": "api-pub.bitfinex.com",
+      "path": "/v2/ticker/tBTCUSD",
+      "samples_requested": 50,
+      "samples_ok": 50,
+      "errors": 0,
+      "connect_ms": 11.965,
+      "connect_ms_min": 11.081,
+      "connect_samples": 5,
+      "error_detail": null,
+      "stats_ms": {
+        "min": 7.2,
+        "p50": 8.2,
+        "p95": 10.22,
+        "p99": 21.34,
+        "max": 31.42,
+        "mean": 8.8
+      },
+      "us": "no",
+      "label": "Bitfinex"
+    },
+    {
+      "venue": "kucoin",
+      "host": "api.kucoin.com",
+      "path": "/api/v1/market/orderbook/level1?symbol=BTC-USDT",
+      "samples_requested": 50,
+      "samples_ok": 50,
+      "errors": 0,
+      "connect_ms": 11.604,
+      "connect_ms_min": 9.06,
+      "connect_samples": 5,
+      "error_detail": null,
+      "stats_ms": {
+        "min": 147.49,
+        "p50": 152.35,
+        "p95": 157.09,
+        "p99": 218.88,
+        "max": 276.42,
+        "mean": 154.69
+      },
+      "us": "no",
+      "label": "KuCoin"
+    }
+  ],
+  "us_blocked": [
+    {
+      "venue": "binance.com",
+      "label": "Binance.com",
+      "host": "api.binance.com",
+      "http_status": 451
+    },
+    {
+      "venue": "bybit",
+      "label": "Bybit",
+      "host": "api.bybit.com",
+      "http_status": 403
+    }
+  ]
+}
